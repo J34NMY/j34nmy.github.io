@@ -4,55 +4,93 @@
   <!-- Portail principal -->
   <url>
     <loc>https://simulateur-citoyen.fr/</loc>
-    <lastmod>2026-06-27</lastmod>
+    <lastmod>2026-07-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
 
-  <!-- Simulateurs retraite progressive -->
+  <!-- Simulateurs retraite progressive (fonctionnaire) -->
+  <url>
+    <loc>https://simulateur-citoyen.fr/simulateur-retraite-progressive/</loc>
+    <lastmod>2026-07-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
   <url>
     <loc>https://simulateur-citoyen.fr/simulateur-retraite-progressive/simulateur_retraite_progressive_V06_guide.html</loc>
-    <lastmod>2026-06-27</lastmod>
+    <lastmod>2026-07-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://simulateur-citoyen.fr/simulateur-retraite-progressive/simulateur_retraite_progressive_V06_expert.html</loc>
-    <lastmod>2026-06-27</lastmod>
+    <lastmod>2026-07-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://simulateur-citoyen.fr/simulateur-retraite-progressive/simulateur_retraite_progressiveV.04.2.8_guide.html</loc>
-    <lastmod>2026-06-27</lastmod>
+    <lastmod>2026-07-05</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://simulateur-citoyen.fr/simulateur-retraite-progressive/simulateur_retraite_progressiveV.04.2.8.html</loc>
+    <lastmod>2026-07-05</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://simulateur-citoyen.fr/simulateur-retraite-progressive/mode-emploi.html</loc>
+    <lastmod>2026-07-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Simulateur retraite progressive (régime général) -->
+  <url>
+    <loc>https://simulateur-citoyen.fr/simulateur-retraite-regime-general/</loc>
+    <lastmod>2026-07-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://simulateur-citoyen.fr/simulateur-retraite-progressive/simulateur_retraite_progressiveV.04.2.8.html</loc>
-    <lastmod>2026-06-27</lastmod>
+    <loc>https://simulateur-citoyen.fr/simulateur-retraite-regime-general/simulateur_retraite_progressive_regime_general_guide.html</loc>
+    <lastmod>2026-07-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://simulateur-citoyen.fr/simulateur-retraite-regime-general/simulateur_retraite_progressive_regime_general_expert.html</loc>
+    <lastmod>2026-07-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://simulateur-citoyen.fr/simulateur-retraite-regime-general/mode-emploi.html</loc>
+    <lastmod>2026-07-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 
   <!-- Simulateur impôt malin -->
   <url>
     <loc>https://simulateur-citoyen.fr/simulateur-impot-per-placement/</loc>
-    <lastmod>2026-06-27</lastmod>
+    <lastmod>2026-07-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://simulateur-citoyen.fr/simulateur-impot-per-placement/assistant-fiscal.html</loc>
-    <lastmod>2026-06-27</lastmod>
+    <lastmod>2026-07-05</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://simulateur-citoyen.fr/simulateur-impot-per-placement/simulateur_impot_PER_et_placement_V1.6.html</loc>
-    <lastmod>2026-06-27</lastmod>
+    <loc>https://simulateur-citoyen.fr/simulateur-impot-per-placement/mode-emploi.html</loc>
+    <lastmod>2026-07-05</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
 
 </urlset>
