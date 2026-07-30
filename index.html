@@ -234,6 +234,22 @@
     .sim-card-header.retraite { border-top: 4px solid var(--navy); }
     .sim-card-header.fiscalite { border-top: 4px solid var(--purple); }
     .sim-card-header.regimegeneral { border-top: 4px solid var(--green); }
+    .sim-card-header.capitalisation { border-top: 4px solid #0891b2; }
+    .group-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.15rem;
+      color: var(--navy);
+      margin: 36px 0 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .group-title:first-of-type { margin-top: 8px; }
+    .sims-grid-1 {
+      display: grid;
+      grid-template-columns: minmax(0, 560px);
+      justify-content: center;
+    }
 
     .sim-badge {
       display: inline-block;
@@ -416,7 +432,7 @@
 <div class="strip">
   <div class="strip-inner">
     <div class="stat">
-      <span class="stat-num">3<span></span></span>
+      <span class="stat-num">4<span></span></span>
       <span class="stat-label">Simulateurs disponibles</span>
     </div>
     <div class="strip-div"></div>
@@ -461,7 +477,9 @@
   <p class="section-eyebrow">Nos outils</p>
   <h2>Les simulateurs disponibles</h2>
 
-  <div class="sims-grid">
+  <!-- GROUPE FONCTIONNAIRES -->
+  <h3 class="group-title">🏛️ Fonctionnaires d'État</h3>
+  <div class="sims-grid sims-grid-1">
 
     <!-- CARTE RETRAITE PROGRESSIVE -->
     <div class="sim-card">
@@ -486,6 +504,72 @@
       </div>
     </div>
 
+  </div>
+
+  <!-- GROUPE REGIME GENERAL -->
+  <h3 class="group-title">💼 Salariés du régime général</h3>
+  <div class="sims-grid">
+
+    <!-- CARTE RETRAITE PROGRESSIVE - REGIME GENERAL -->
+    <div class="sim-card">
+      <div class="sim-card-header regimegeneral">
+        <span class="sim-badge gratuit">Gratuit</span>
+        <h3>Retraite Progressive — Régime Général</h3>
+        <p>Salarié du privé, fin de carrière — Estimez vos revenus pendant et après votre retraite progressive, base CNAV + complémentaire Agirc-Arrco.</p>
+      </div>
+      <div class="sim-card-body">
+        <ul class="sim-features">
+          <li>Calcul salaire réduit + pension provisoire par quotité</li>
+          <li>Retraite complémentaire Agirc-Arrco (points, coefficient propre)</li>
+          <li>Pension définitive projetée après la RP</li>
+          <li>Analyse rachat de trimestres — barème officiel CNAV</li>
+          <li>Comparaison avec un placement (Livret A, PEA)</li>
+          <li>Mode Guidé (6 étapes) et Mode Expert</li>
+        </ul>
+        <div class="sim-versions">
+          <a href="https://simulateur-citoyen.fr/simulateur-retraite-regime-general/"
+             class="sim-version-btn main" target="_blank">🏢 Accéder au simulateur</a>
+        </div>
+        <div class="sim-reglementation" style="margin-top:12px;">
+          📋 Circulaire Cnav 2026-07 · Circulaire Agirc-Arrco 2025-15-DT<br>
+          📋 Applicable aux salariés du régime général
+        </div>
+      </div>
+    </div>
+
+    <!-- CARTE RETRAITE PAR CAPITALISATION -->
+    <div class="sim-card">
+      <div class="sim-card-header capitalisation">
+        <span class="sim-badge beta">Nouveau</span>
+        <h3>Retraite par Capitalisation</h3>
+        <p>Salarié du privé, début de carrière — Projetez votre pension future et comparez CTO, PEA et PER pour épargner en complément.</p>
+      </div>
+      <div class="sim-card-body">
+        <ul class="sim-features">
+          <li>Projection de carrière et de pension sur 30-40 ans</li>
+          <li>Comparateur d'épargne : 100% sur CTO, PEA ou PER</li>
+          <li>ETF réels vérifiés (ISIN, frais) pour chaque indice</li>
+          <li>Fiscalité 2026 à jour (flat tax 31,4%, PEA 18,6%)</li>
+          <li>Export PDF, ETF personnalisé, comparaison multi-scénarios</li>
+          <li>Mode Guidé et Mode Expert</li>
+        </ul>
+        <div class="sim-versions">
+          <a href="https://simulateur-citoyen.fr/simulateur-retraite-capitalisation/"
+             class="sim-version-btn main" target="_blank">📈 Accéder au simulateur</a>
+        </div>
+        <div class="sim-reglementation" style="margin-top:12px;">
+          📋 LFSS 2026 · Art. L221-30/31 CMF (PEA)<br>
+          📋 Applicable aux salariés du régime général
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- GROUPE IMPOT -->
+  <h3 class="group-title">💶 Fiscalité</h3>
+  <div class="sims-grid sims-grid-1">
+
     <!-- CARTE IMPÔT / PER -->
     <div class="sim-card">
       <div class="sim-card-header fiscalite">
@@ -509,33 +593,6 @@
         <div class="sim-reglementation" style="margin-top:12px;">
           📋 Barème fiscal 2025 · Déclaration 2026 · Revenus 2025<br>
           📋 Applicable à tous les contribuables français
-        </div>
-      </div>
-    </div>
-
-    <!-- CARTE RETRAITE PROGRESSIVE - REGIME GENERAL -->
-    <div class="sim-card">
-      <div class="sim-card-header regimegeneral">
-        <span class="sim-badge beta">Nouveau</span>
-        <h3>Retraite Progressive — Régime Général</h3>
-        <p>Salarié du privé — Estimez vos revenus pendant et après votre retraite progressive, base CNAV + complémentaire Agirc-Arrco.</p>
-      </div>
-      <div class="sim-card-body">
-        <ul class="sim-features">
-          <li>Calcul salaire réduit + pension provisoire par quotité</li>
-          <li>Retraite complémentaire Agirc-Arrco (points, coefficient propre)</li>
-          <li>Pension définitive projetée après la RP</li>
-          <li>Analyse rachat de trimestres — barème officiel CNAV</li>
-          <li>Comparaison avec un placement (Livret A, PEA)</li>
-          <li>Mode Guidé (6 étapes) et Mode Expert</li>
-        </ul>
-        <div class="sim-versions">
-          <a href="https://simulateur-citoyen.fr/simulateur-retraite-regime-general/"
-             class="sim-version-btn main" target="_blank">🏢 Accéder au simulateur</a>
-        </div>
-        <div class="sim-reglementation" style="margin-top:12px;">
-          📋 Circulaire Cnav 2026-07 · Circulaire Agirc-Arrco 2025-15-DT<br>
-          📋 Applicable aux salariés du régime général
         </div>
       </div>
     </div>
