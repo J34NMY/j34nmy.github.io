@@ -75,25 +75,25 @@
 
   <!-- Simulateur retraite par capitalisation -->
   <url>
-    <loc>https://simulateur-citoyen.fr/simulateur-retraite-capitalisation/</loc>
+    <loc>https://simulateur-citoyen.fr/simulateur-retraite-et-epargne-regime-general/</loc>
     <lastmod>2026-07-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://simulateur-citoyen.fr/simulateur-retraite-capitalisation/simulateur_retraite_capitalisation_guide.html</loc>
+    <loc>https://simulateur-citoyen.fr/simulateur-retraite-et-epargne-regime-general/simulateur_retraite_capitalisation_guide.html</loc>
     <lastmod>2026-07-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://simulateur-citoyen.fr/simulateur-retraite-capitalisation/simulateur_retraite_capitalisation_expert.html</loc>
+    <loc>https://simulateur-citoyen.fr/simulateur-retraite-et-epargne-regime-general/simulateur_retraite_capitalisation_expert.html</loc>
     <lastmod>2026-07-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://simulateur-citoyen.fr/simulateur-retraite-capitalisation/mode-emploi.html</loc>
+    <loc>https://simulateur-citoyen.fr/simulateur-retraite-et-epargne-regime-general/mode-emploi.html</loc>
     <lastmod>2026-07-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
