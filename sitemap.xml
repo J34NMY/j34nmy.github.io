@@ -145,6 +145,14 @@
     <priority>0.7</priority>
   </url>
 
+  <!-- Mentions legales -->
+  <url>
+    <loc>https://simulateur-citoyen.fr/mentions-legales.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
   <!-- Guide demarchage telephonique -->
   <url>
     <loc>https://simulateur-citoyen.fr/demarchage-telephonique-2026.html</loc>
